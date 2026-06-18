@@ -1,0 +1,12 @@
+.wrangler/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+
+# Local design handoff/source files. Production assets are copied into public/assets.
+design_handoff_dorset_alliance_site/
+/2nd photo.jpg
+/founder.jpg
+/hero_section_photo.jpg
+/logo.jpeg
